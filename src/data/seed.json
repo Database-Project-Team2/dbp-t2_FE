@@ -9,7 +9,7 @@
       "hire_date": "2024-01-15",
       "resignation_date": null,
       "total_career_months": 27,
-      "skill_description": "Java, SQL 및 프로젝트 협업 경험",
+      "skill_description": "Java, Spring Boot, SQL, 프로젝트 관리",
       "job_category": "DEVELOPER",
       "login_id": "demo01",
       "system_role": "MANAGEMENT"
@@ -23,7 +23,7 @@
       "hire_date": "2024-01-15",
       "resignation_date": null,
       "total_career_months": 30,
-      "skill_description": "Java, SQL 및 프로젝트 협업 경험",
+      "skill_description": "Java, Spring Boot, MySQL",
       "job_category": "DEVELOPER",
       "login_id": "demo02",
       "system_role": "EMPLOYEE"
@@ -37,7 +37,7 @@
       "hire_date": "2024-01-15",
       "resignation_date": null,
       "total_career_months": 33,
-      "skill_description": "Java, SQL 및 프로젝트 협업 경험",
+      "skill_description": "Java, JPA, SQL 및 프로젝트 협업 경험",
       "job_category": "DEVELOPER",
       "login_id": "demo03",
       "system_role": "EMPLOYEE"
@@ -51,7 +51,7 @@
       "hire_date": "2024-01-15",
       "resignation_date": null,
       "total_career_months": 36,
-      "skill_description": "Java, SQL 및 프로젝트 협업 경험",
+      "skill_description": "Python, 테스트 자동화, SQL",
       "job_category": "DEVELOPER",
       "login_id": "demo04",
       "system_role": "EMPLOYEE"
@@ -65,7 +65,7 @@
       "hire_date": "2024-01-15",
       "resignation_date": null,
       "total_career_months": 39,
-      "skill_description": "Java, SQL 및 프로젝트 협업 경험",
+      "skill_description": "프로젝트 관리, 일정·리스크 관리, SQL",
       "job_category": "DEVELOPER",
       "login_id": "demo05",
       "system_role": "EMPLOYEE"
@@ -79,7 +79,7 @@
       "hire_date": "2025-03-03",
       "resignation_date": null,
       "total_career_months": 42,
-      "skill_description": "Java, SQL 및 프로젝트 협업 경험",
+      "skill_description": "Figma, UI 디자인, React",
       "job_category": "DEVELOPER",
       "login_id": "demo06",
       "system_role": "EMPLOYEE"
@@ -93,7 +93,7 @@
       "hire_date": "2025-03-03",
       "resignation_date": null,
       "total_career_months": 45,
-      "skill_description": "Java, SQL 및 프로젝트 협업 경험",
+      "skill_description": "React, TypeScript, Node.js",
       "job_category": "DEVELOPER",
       "login_id": "demo07",
       "system_role": "EMPLOYEE"
@@ -107,7 +107,7 @@
       "hire_date": "2025-03-03",
       "resignation_date": null,
       "total_career_months": 48,
-      "skill_description": "Java, SQL 및 프로젝트 협업 경험",
+      "skill_description": "시장 분석, SQL, 데이터 시각화",
       "job_category": "MARKETING",
       "login_id": "demo08",
       "system_role": "EMPLOYEE"
@@ -135,7 +135,7 @@
       "hire_date": "2025-03-03",
       "resignation_date": "2026-10-01",
       "total_career_months": 54,
-      "skill_description": "Java, SQL 및 프로젝트 협업 경험",
+      "skill_description": "R, Python, 통계 분석",
       "job_category": "RESEARCH",
       "login_id": "demo10",
       "system_role": "EMPLOYEE"
