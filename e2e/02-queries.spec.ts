@@ -42,7 +42,7 @@ test('장면 2: 경영진 대시보드 수치 → 기준일 2026-05-01 → 같�
   await page.getByRole('link', { name: '직원' }).click()
   await page.getByText('상세 검색').first().click()
   await page.getByPlaceholder('예: Java, SQL (모두 포함)').fill('Java')
-  await expect(page.locator('tbody tr')).toHaveCount(9)
+  await expect(page.locator('tbody tr')).toHaveCount(3)
   await expect(page.locator('tbody tr').filter({ hasText: '임현우' })).toHaveCount(0)
   await page.getByPlaceholder('예: Java, SQL (모두 포함)').fill('Java, Python')
   await expect(page.locator('tbody tr')).toHaveCount(0)

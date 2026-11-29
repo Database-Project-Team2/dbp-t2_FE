@@ -48,10 +48,13 @@ export function EvaluationsPage({
         title="프로젝트 평가"
         description="종료한 프로젝트의 평가를 작성하고 결과를 확인하세요."
         actions={
-          <Button variant="primary" onClick={() => setTab('write')}>
-            <Icon name="plus" size={18} />
-            평가 작성
-          </Button>
+          // 탭 전환 버튼이라 평가할 프로젝트 탭에서는 숨긴다(작성은 각 행의 버튼으로).
+          tab === 'results' && (
+            <Button variant="primary" onClick={() => setTab('write')}>
+              <Icon name="plus" size={18} />
+              평가 작성
+            </Button>
+          )
         }
       />
       <Card as="section">

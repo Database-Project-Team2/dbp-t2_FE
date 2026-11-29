@@ -116,6 +116,12 @@ test('장면 4 보강: 진행 중인 프로젝트 3은 평가 목록에 없고 A
   await page.goto('/#/evaluations/write')
   await expect(page.getByRole('heading', { name: '유통 재고관리 시스템' })).toBeVisible()
   await expect(page.getByRole('heading', { name: '교육 콘텐츠 관리 시스템' })).toHaveCount(0)
+  // 상단 "평가 작성"은 탭 전환 버튼이라 평가할 프로젝트 탭에서는 보이지 않는다.
+  const header = page.getByRole('heading', { name: '프로젝트 평가', level: 1 }).locator('xpath=../..')
+  await expect(header.getByRole('button', { name: '평가 작성' })).toHaveCount(0)
+  await page.getByRole('button', { name: /전체 평가 결과|참여 프로젝트 평가/ }).click()
+  await header.getByRole('button', { name: '평가 작성' }).click()
+  await expect(page.getByRole('heading', { name: '유통 재고관리 시스템' })).toBeVisible()
   const api = await apiContext(await apiLogin('demo02'))
   const response = await api.post('evaluations', {
     data: {
